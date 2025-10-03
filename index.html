@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Age calculator app</title>
+</head>
+<body class="container d-flex flex-column justify-content-center align-items-center" style="height: 100vh;">
+<main class="container col-6">
+    <form id="form" class="d-grid gap-3">
+      <div class="col-10 d-flex justify-content-evenly">
+          <div class="col-3">
+          <label for="Day" class="form-label Day">Day</label>
+          <input type="text" class="form-control" name="Day" maxlength="2" placeholder="DD" id="Day">
+          <div id="errorDay" class="error2">
+  
+          </div>
+        </div>
+        <div class="col-3">
+          <label for="Month" class="form-label Month">Month</label>
+          <input type="text" class="form-control" id="Month" maxlength="2" placeholder="MM" name="Month">
+          <div id="errorMonth" class="error2 ">
+  
+          </div>
+        </div>
+        <div class="col-3">
+          <label for="Year" class="form-label Year">Year</label>
+          <input type="text" class="form-control" name="Year" maxlength="4" placeholder="YYYY" id="Year">
+          <div id="errorYear" class="error2">
+  
+          </div>
+        </div>
+      </div>
+      <div class="col-12 d-flex align-items-center justify-content-center">
+        <hr class="col-9">
+        <button id="btn" class="btn btn-primary " type="button"><img src="./assets/images/icon-arrow.svg" alt=""></button>
+      </div>
+    </form>
+    <div id="data">
+      <h1><span class="fontColor" id="numOfYear">--</span> years</h1>
+      <h1><span class="fontColor" id="numOfMonth">--</span> months</h1>
+      <h1><span class="fontColor" id="numOfDay">--</span> days</h1>
+    </div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="./main.js"></script>
+</body>
+</html>
